@@ -1,0 +1,5 @@
+### GET request to example server
+POST http://localhost:8080/spring_mvc_001_war/students
+    ?id=101&name=samrat&age=22
+
+###
